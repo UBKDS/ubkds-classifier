@@ -30,7 +30,7 @@ The UBKDS taxonomy, domain definitions, functional subcodes, and RID rules are g
 
 ## What Is Out of Scope
 
-❌ **Adding new domains or sub-domains** — The taxonomy is fixed at 100 sub-domains across 10 primary domains per UBKDS v1.0. Additions are a matter for the Stewardship Body.
+❌ **Adding new domains or sub-domains** — The taxonomy is fixed at 100 sub-domains across 10 primary domains per UBKDS v1.2. Additions are a matter for the Stewardship Body.
 
 ❌ **Changing functional subcode definitions** — `.0`–`.9` are canonical. They do not change here.
 
@@ -50,8 +50,8 @@ Use the issue templates provided. For classification bugs, please include enough
 
 - Keep PRs focused on a single concern
 - Do not modify `references/taxonomy.md` unless the UBKDS standard has been updated (link the updated canonical page in your PR)
-- All changes must remain compatible with UBKDS v1.0 (UBKDS.org)
+- All changes must remain compatible with UBKDS v1.2 (UBKDS.org)
 
 ---
 
-> This skill is compatible with UBKDS v1.0 (UBKDS.org)
+> This skill is compatible with UBKDS v1.2 (UBKDS.org)

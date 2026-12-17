@@ -1,8 +1,8 @@
 # UBKDS Classifier Skill for Claude
 
-> **A Claude skill that implements the Universal Business Knowledge Decimal System (UBKDS) v1.0 — a universal standard for classifying business knowledge artifacts.**
+> **A Claude skill that implements the Universal Business Knowledge Design System (UBKDS) v1.2 — a universal standard for classifying business knowledge artifacts.**
 
-[![UBKDS v1.0](https://img.shields.io/badge/UBKDS-v1.0%20Active-blue)](https://ubkds.org)
+[![UBKDS v1.2](https://img.shields.io/badge/UBKDS-v1.2%20Active-blue)](https://ubkds.org)
 [![Standard](https://img.shields.io/badge/Standard-Universal-green)](https://ubkds.org/standard)
 [![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey)](LICENSE)
 
@@ -37,7 +37,7 @@ This skill implements the UBKDS standard as-is. It is **not customizable** and *
 - It does not adapt the taxonomy to your internal org chart
 - It does not rename or redefine canonical domains
 - It does not add proprietary categories
-- It applies the universal standard so your implementation is portable, auditable, and compatible with UBKDS v1.0
+- It applies the universal standard so your implementation is portable, auditable, and compatible with UBKDS v1.2
 
 If you need organization-specific mapping (e.g., connecting your internal service model or business units to UBKDS sub-domains), create a **companion context skill** in your own repository that layers on top of this one. This skill stays clean.
 
@@ -129,7 +129,7 @@ Artifact Family:
   Training:  220.7.0000
   Metrics:   220.6.0000
 
-Cite as: UBKDS v1.0 (UBKDS.org)
+Cite as: UBKDS v1.2 (UBKDS.org)
 ```
 
 ## Repository Structure
@@ -142,14 +142,14 @@ ubkds-classifier/
 ├── ubkds-classifier/                  # The skill folder
 │   ├── SKILL.md                       # Main skill instructions for Claude
 │   └── references/
-│       └── taxonomy.md                # Full UBKDS v1.0 canonical taxonomy
+│       └── taxonomy.md                # Full UBKDS v1.2 canonical taxonomy
 └── releases/
     └── ubkds-classifier.skill         # Packaged .skill file for Claude.ai upload
 ```
 
 ## The Standard
 
-This skill implements UBKDS v1.0, published and maintained by the UBKDS Stewardship Body.
+This skill implements the Domain layer of UBKDS v1.2, published and maintained by the UBKDS Stewardship Body.
 
 | Resource | URL |
 |----------|-----|
@@ -159,7 +159,7 @@ This skill implements UBKDS v1.0, published and maintained by the UBKDS Stewards
 | Governance | ubkds.org/stewardship/governance |
 | Usage & Trademark | ubkds.org/stewardship/usage |
 
-Cite as: UBKDS v1.0 (UBKDS.org)
+Cite as: UBKDS v1.2 (UBKDS.org)
 
 ## Versioning
 
@@ -167,7 +167,8 @@ This skill tracks the UBKDS standard version. When the standard is updated, this
 
 | Skill Version | UBKDS Version | Status |
 |--------------|--------------|--------|
-| 1.0.0 | v1.0 | Active |
+| 1.1.0 | v1.2 | Active |
+| 1.0.0 | v1.0 | Superseded |
 
 ## Contributing
 
@@ -191,6 +192,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for details.
 
 This skill is released under the [Apache 2.0 License](LICENSE).
 
-UBKDS is a trademark of the UBKDS Stewardship Body. This skill is compatible with UBKDS v1.0 (UBKDS.org) and is not an official publication of the Stewardship Body.
+UBKDS is a trademark of the UBKDS Stewardship Body. This skill is compatible with UBKDS v1.2 (UBKDS.org) and is not an official publication of the Stewardship Body.
 
-> Compatible with UBKDS v1.0 (UBKDS.org)
+> Compatible with UBKDS v1.2 (UBKDS.org)

@@ -1,5 +1,5 @@
-# UBKDS Canonical Taxonomy — v1.0
-Source: UBKDS.org | Cite as: UBKDS v1.0 (UBKDS.org)
+# UBKDS Canonical Taxonomy - v1.2
+Source: UBKDS.org | Cite as: UBKDS v1.2 (UBKDS.org)
 
 ## Primary Domains (10)
 

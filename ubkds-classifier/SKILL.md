@@ -1,11 +1,11 @@
 ---
 name: ubkds-classifier
-description: "Classify any knowledge artifact using UBKDS v1.0. Use when assigning a UBKDS code to any document, SOP, policy, template, job aid, checklist, or knowledge item. Also use when creating or updating artifacts that need a UBKDS ID. Trigger phrases: what is the UBKDS for, classify this, assign a UBKDS ID. Source of truth: UBKDS.org."
+description: "Classify any knowledge artifact using UBKDS v1.2. Use when assigning a UBKDS code to any document, SOP, policy, template, job aid, checklist, or knowledge item. Also use when creating or updating artifacts that need a UBKDS ID. Trigger phrases: what is the UBKDS for, classify this, assign a UBKDS ID. Source of truth: UBKDS.org."
 ---
 
 # UBKDS Classifier
 
-Classify knowledge artifacts using the Universal Business Knowledge Decimal System (UBKDS) v1.0. Canonical source: https://ubkds.org | Cite as: UBKDS v1.0 (UBKDS.org)
+Classify knowledge artifacts using the Universal Business Knowledge Design System (UBKDS) v1.2. This skill covers the Domain layer (where an artifact belongs), the layer every UBKDS adoption starts with. Canonical source: https://ubkds.org | Cite as: UBKDS v1.2 (UBKDS.org)
 
 **Before classifying:** Read `references/taxonomy.md` for the full domain and sub-domain reference.
 
@@ -24,7 +24,7 @@ UBKDS answers three independent questions about every knowledge item:
 **RID Format (optional):** `###.#.####`
 - `###` = Sub-domain code (meaning)
 - `.#` = Functional subcode (how it's used)
-- `.####` = Relational identifier (links artifact families — no inherent meaning)
+- `.####` = Relational identifier: four characters, each a letter (A-Z) or digit (0-9). It links artifact families and carries no inherent meaning. `0000` is the default
 
 ---
 
@@ -98,7 +98,7 @@ UBKDS Classification: [###].[#].[####]
 Domain: [Primary domain name]
 Sub-Domain: [Sub-domain name]
 Function: [Functional subcode name]
-RID: [#### or "0000 — pending knowledge set assignment"]
+RID: [four characters, A-Z or 0-9, or "0000 - pending knowledge set assignment"]
 
 Rationale: [1-2 sentences explaining the primary subject determination
 and any disambiguation decisions made]
@@ -109,7 +109,7 @@ Artifact Family (if applicable):
   Training:  [###].7.[####]
   Metrics:   [###].6.[####]
 
-Cite as: UBKDS v1.0 (UBKDS.org)
+Cite as: UBKDS v1.2 (UBKDS.org)
 ```
 
 ---
